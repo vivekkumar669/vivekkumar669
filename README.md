@@ -10,7 +10,6 @@ Hi, I'm **Vivek Kumar** 👋<br>I’m a **Computer Science student** with a stro
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=vivekkumar669&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=vivekkumar669&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vivekkumar669&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
